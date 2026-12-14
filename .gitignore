@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Snakemake
+.snakemake/
+*.snakemake.log
+
+# Raw sequencing data
+rnaseq/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Reference data
+ref/
+
+# Salmon index
+files/results/salmon_index/
+
+# Large intermediate files
+*.rds
+
+# Conda environments
+.conda/
+
+# Intermediate Salmon quantification
+files/results/salmon/
+
+# Trimmed FASTQ files
+files/results/trimmed/*.fastq.gz
+
+# MultiQC supporting data folders
+files/results/multiqc/multiqc_report_data*/
+
+# Fastp reports (intermediate QC files)
+files/results/trimmed/
+
+# Keep final analysis outputs only

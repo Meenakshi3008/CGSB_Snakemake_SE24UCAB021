@@ -1,0 +1,10 @@
+fastp:
+  qualified_quality: 20
+  length_required: 30
+
+salmon:
+  kmer: 31
+
+deseq2:
+  padj: 0.01
+  lfc_threshold: 1

@@ -1,0 +1,3 @@
+deseq2:
+  padj: 0.01
+  lfc_threshold: 1
